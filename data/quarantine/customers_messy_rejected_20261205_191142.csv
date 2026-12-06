@@ -1,0 +1,6 @@
+customer_id,full_name,email,signup_date,plan,monthly_spend,state,rejection_reasons
+5,Charlie White,charlie.white@example,2026-03-08,pro,29.99,FL,email: invalid email format: 'charlie.white@example'
+6,,missing.name@example.com,2026-03-09,basic,9.99,GA,full_name: missing required value
+7,David Black,david.black@example.com,2026-03-10,gold,59.99,GA,"plan: value 'gold' not in allowed list ['basic', 'pro', 'enterprise']"
+8,Eve Adams,eve.adams@example.com,,basic,15.0,WA,signup_date: missing required value
+9,Frank Miller,frank.miller@example.com,2026-03-12,pro,-25.0,OH,monthly_spend: below minimum 0.0: -25.0

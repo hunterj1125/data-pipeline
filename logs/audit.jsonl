@@ -1,0 +1,41 @@
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "Customer ID", "before": "Customer ID", "after": "customer_id", "rule": "normalise column name"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "Full Name", "before": "Full Name", "after": "full_name", "rule": "normalise column name"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "Email", "before": "Email", "after": "email", "rule": "normalise column name"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "Signup Date", "before": "Signup Date", "after": "signup_date", "rule": "normalise column name"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "Plan", "before": "Plan", "after": "plan", "rule": "normalise column name"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "Monthly Spend", "before": "Monthly Spend", "after": "monthly_spend", "rule": "normalise column name"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "State", "before": "State", "after": "state", "rule": "normalise column name"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 1, "column": "full_name", "before": "  john smith  ", "after": "john smith", "rule": "trim whitespace"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 13, "column": "full_name", "before": "  henry wilson", "after": "henry wilson", "rule": "trim whitespace"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 1, "column": "full_name", "before": "john smith", "after": "John Smith", "rule": "case -> title"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 2, "column": "full_name", "before": "JANE DOE", "after": "Jane Doe", "rule": "case -> title"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 8, "column": "full_name", "before": "JANE DOE", "after": "Jane Doe", "rule": "case -> title"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 13, "column": "full_name", "before": "henry wilson", "after": "Henry Wilson", "rule": "case -> title"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 1, "column": "email", "before": "John.Smith@Example.COM", "after": "john.smith@example.com", "rule": "case -> lower"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 1, "column": "signup_date", "before": "03/04/2026", "after": "2026-03-04", "rule": "date -> ISO format"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 3, "column": "signup_date", "before": "March 6, 2026", "after": "2026-03-06", "rule": "date -> ISO format"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 9, "column": "signup_date", "before": "not-a-date", "after": "", "rule": "unparseable date -> blank"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 13, "column": "signup_date", "before": " 2026-03-14 ", "after": "2026-03-14", "rule": "date -> ISO format"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 1, "column": "plan", "before": "Pro", "after": "pro", "rule": "case -> lower"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 3, "column": "plan", "before": "ENTERPRISE", "after": "enterprise", "rule": "case -> lower"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 13, "column": "plan", "before": "BASIC", "after": "basic", "rule": "case -> lower"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 4, "column": "monthly_spend", "before": "not-a-number", "after": "", "rule": "non-numeric value -> blank"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 1, "column": "state", "before": "ga", "after": "GA", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 3, "column": "state", "before": "ny", "after": "NY", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 4, "column": "state", "before": "tx", "after": "TX", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 5, "column": "state", "before": "fl", "after": "FL", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 6, "column": "state", "before": "ga", "after": "GA", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 7, "column": "state", "before": "ga", "after": "GA", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 9, "column": "state", "before": "wa", "after": "WA", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 10, "column": "state", "before": "oh", "after": "OH", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 11, "column": "state", "before": "ca", "after": "CA", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 12, "column": "state", "before": "ca", "after": "CA", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": 13, "column": "state", "before": "sc", "after": "SC", "rule": "case -> upper"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "row dropped", "after": "row 8: exact duplicate of an earlier row", "rule": "event"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "row dropped", "after": "row 12: exact duplicate of an earlier row", "rule": "event"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "duplicates removed", "after": "2 exact duplicate row(s)", "rule": "event"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "row rejected", "after": "row 6: full_name: missing required value", "rule": "event"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "row rejected", "after": "row 5: email: invalid email format: 'charlie.white@example'", "rule": "event"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "row rejected", "after": "row 9: signup_date: missing required value", "rule": "event"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "row rejected", "after": "row 7: plan: value 'gold' not in allowed list ['basic', 'pro', 'enterprise']", "rule": "event"}
+{"ts": "2026-12-06T00:11:42+00:00", "file": "customers_messy.csv", "row": "-", "column": "-", "before": "row rejected", "after": "row 10: monthly_spend: below minimum 0.0: -25.0", "rule": "event"}

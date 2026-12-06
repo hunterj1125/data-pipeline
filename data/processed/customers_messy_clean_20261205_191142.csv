@@ -1,0 +1,7 @@
+customer_id,full_name,email,signup_date,plan,monthly_spend,state
+1,John Smith,john.smith@example.com,2026-03-04,pro,49.99,GA
+2,Jane Doe,jane.doe@example.com,2026-03-05,basic,19.99,GA
+3,Bob Brown,bob.brown@example.com,2026-03-06,enterprise,499.0,NY
+4,Alice Green,alice.green@example.com,2026-03-07,pro,,TX
+10,Grace Lee,grace.lee@example.com,2026-03-13,enterprise,899.5,CA
+11,Henry Wilson,henry.wilson@example.com,2026-03-14,basic,25.0,SC

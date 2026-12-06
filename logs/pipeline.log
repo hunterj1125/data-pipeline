@@ -1,0 +1,2 @@
+2026-12-05 19:11:42,040 | INFO    | DONE | customers_messy.csv | in=13 out=6 rejected=5 changes=41 -> customers_messy_clean_20261205_191142.csv, customers_messy_rejected_20261205_191142.csv
+2026-12-05 19:11:42,041 | INFO    | EMAIL (disabled, would have sent) | Data pipeline - run summary | to ['you@example.com']

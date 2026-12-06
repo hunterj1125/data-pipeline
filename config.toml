@@ -1,0 +1,87 @@
+# ============================================================
+#  Automated CSV Data Pipeline - configuration
+#  Everything a client deployment needs to change lives here.
+#  No code changes are needed to adapt this to a new dataset:
+#  point it at the folders, describe the columns, set email.
+# ============================================================
+
+[pipeline]
+inbox_dir       = "data/inbox"        # drop raw CSVs here (watched)
+processed_dir   = "data/processed"    # cleaned files land here
+quarantine_dir  = "data/quarantine"   # files/rows that fail go here
+archive_dir     = "data/archive"      # originals are archived after a run
+file_pattern    = "*.csv"
+dedupe_files    = true                # skip a file whose exact bytes were already processed
+watch_interval_seconds = 30           # used by --watch mode
+
+# ------------------------------------------------------------
+#  Schema: one [[schema.columns]] block per expected column.
+#  type: "string" | "email" | "date" | "int" | "float"
+#  required: a row missing a required value is rejected (not silently kept)
+#  unique:   duplicates on this column are removed (first row wins)
+#  case:     "lower" | "upper" | "title" | "" (string/email only)
+#  min/max:  numeric bounds (int/float only)
+#  allowed:  list of permitted values (checked after cleaning)
+# ------------------------------------------------------------
+
+[[schema.columns]]
+name = "customer_id"
+type = "int"
+required = true
+unique = true
+
+[[schema.columns]]
+name = "full_name"
+type = "string"
+required = true
+case = "title"
+
+[[schema.columns]]
+name = "email"
+type = "email"
+required = true
+case = "lower"
+
+[[schema.columns]]
+name = "signup_date"
+type = "date"
+required = true
+
+[[schema.columns]]
+name = "plan"
+type = "string"
+required = false
+case = "lower"
+allowed = ["basic", "pro", "enterprise"]
+
+[[schema.columns]]
+name = "monthly_spend"
+type = "float"
+required = false
+min = 0.0
+max = 100000.0
+
+[[schema.columns]]
+name = "state"
+type = "string"
+required = false
+case = "upper"
+
+# ------------------------------------------------------------
+#  Email notifications.
+#  enabled = false is safe for local runs: the pipeline logs
+#  "would have emailed" instead of sending.
+#  Credentials come from environment variables, never from
+#  this file:  PIPELINE_SMTP_USER / PIPELINE_SMTP_PASSWORD
+#  (For Gmail/Outlook use an app password, not your real one.)
+# ------------------------------------------------------------
+
+[email]
+enabled         = false
+smtp_host       = "smtp.gmail.com"
+smtp_port       = 587
+use_tls         = true
+from_address    = "pipeline@example.com"
+recipients      = ["you@example.com"]
+send_summary_on_success = true   # run summary after each successful file
+alert_on_failure        = true   # immediate alert, run log attached

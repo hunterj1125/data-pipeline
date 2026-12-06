@@ -1,0 +1,14 @@
+Customer ID,Full Name,Email,Signup Date,Plan,Monthly Spend,State
+1,  john smith  ,John.Smith@Example.COM,03/04/2026,Pro,49.99,ga
+2,JANE DOE,jane.doe@example.com,2026-03-05,basic,19.99,GA
+3,Bob Brown,bob.brown@example.com,"March 6, 2026",ENTERPRISE,499.00,ny
+4,Alice Green,alice.green@example.com,2026-03-07,pro,not-a-number,tx
+5,Charlie White,charlie.white@example,2026-03-08,pro,29.99,fl
+6,,missing.name@example.com,2026-03-09,basic,9.99,ga
+7,David Black,david.black@example.com,2026-03-10,gold,59.99,ga
+2,JANE DOE,jane.doe@example.com,2026-03-05,basic,19.99,GA
+8,Eve Adams,eve.adams@example.com,not-a-date,basic,15.00,wa
+9,Frank Miller,frank.miller@example.com,2026-03-12,pro,-25.00,oh
+10,Grace Lee,grace.lee@example.com,2026-03-13,enterprise,899.50,ca
+10,Grace Lee,grace.lee@example.com,2026-03-13,enterprise,899.50,ca
+11,  henry wilson,henry.wilson@example.com, 2026-03-14 ,BASIC,25.00,sc
